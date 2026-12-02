@@ -12,6 +12,25 @@ Named for what it is. A patchbay doesn't hold instruments; it decides which
 signal reaches which input. Here the cables are 3.6 MB LoRA adapters, and
 swapping one costs nothing.
 
+> ## ⚠️ Proof of concept — not a daily driver
+>
+> This is **research scaffolding**, written to answer one question: *is
+> adapter-level routing per request actually cheap?* It answers that, with
+> numbers. It is not a product, not a library, and not something to build on yet.
+>
+> **Do not expect any of the following:** a config file (paths are edited in
+> source), packaging or installation, a stable API, error handling for anything
+> outside the measured paths, cross-platform support (macOS oracles only),
+> multi-user or multi-session serving, tests for the REPL itself, or a specialist
+> model that beats the base model.
+>
+> **Do expect:** hardcoded paths, one user, one box, a handful of adapters that
+> mostly don't work, and a chat loop that is a demonstrator rather than a tool.
+>
+> The mechanisms are measured and the gate is real (`make test`, 12 checks). The
+> rest is a prototype. Treat every number here as evidence about the *idea*, not
+> as a claim about software you can depend on.
+
 ---
 
 ## Why this exists
