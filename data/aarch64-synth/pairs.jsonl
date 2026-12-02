@@ -1,0 +1,1 @@
+{"prompt": "Write a macOS AArch64 program that returns exit status 42 and prints nothing.", "completion": ".global _main\n\n_main:\n    mov   w0, #42\n    ret", "stdout": "", "task": "exit42"}

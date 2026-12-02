@@ -1,0 +1,11 @@
+root ::= line*
+line ::= [ \t]* ( label | instruction | directive | comment )? "\n"
+label ::= ( name | [0-9]+ ) ":"
+name ::= [A-Za-z_.$] [A-Za-z0-9_.$]*
+comment ::= ("//" | "@") [^\n]*
+instruction ::= mnemonic ( " " | "\t" ) operands?
+operands ::= operand ( [ \t]* "," [ \t]* operand )*
+operand ::= [A-Za-z0-9_.\[\]#!@-] [A-Za-z0-9_.\[\]#!@- ]*
+directive ::= "." directive-name ( [ \t] [^\n]* )?
+directive-name ::= "global" | "globl" | "text" | "data" | "section" | "align" | "p2align" | "asciz" | "ascii" | "string" | "cstring" | "word" | "quad" | "byte" | "type" | "size" | "equ" | "set" | "macro" | "endm" | "rept" | "endr" | "ltorg" | "file" | "ident" | "subsections_via_symbols"
+mnemonic ::= "mov" | "movz" | "movk" | "mvn" | "ldr" | "str" | "ldrb" | "strb" | "ldrh" | "strh" | "ldrsb" | "ldrsh" | "ldrsw" | "ldur" | "stur" | "ldp" | "stp" | "ldnp" | "stnp" | "add" | "adds" | "sub" | "subs" | "adc" | "sbc" | "neg" | "negs" | "cmp" | "cmn" | "mul" | "madd" | "msub" | "smulh" | "umulh" | "sdiv" | "udiv" | "and" | "orr" | "eor" | "bic" | "orn" | "ands" | "tst" | "lsl" | "lsr" | "asr" | "ror" | "lslv" | "lsrv" | "asrv" | "rorv" | "b" | "bl" | "br" | "blr" | "bx" | "ret" | "cbz" | "cbnz" | "tbz" | "tbnz" | "csel" | "csinc" | "csinv" | "csneg" | "cinc" | "cinv" | "cneg" | "cset" | "csetm" | "ccmp" | "ccmn" | "svc" | "hvc" | "brk" | "nop" | "dmb" | "dsb" | "isb" | "prfm" | "yield" | "wfe" | "wfi" | "sev" | "adr" | "adrp" | "fmov" | "fadd" | "fsub" | "fmul" | "fdiv" | "fcmp" | "fcsel" | "fabs" | "fneg" | "fsqrt" | "fmin" | "fmax" | "scvtf" | "ucvtf" | "fcvt" | "fcvtzs" | "fcvtzu" | "ld1" | "ld2" | "ld3" | "ld4" | "st1" | "st2" | "st3" | "st4" | "ins" | "dup" | "umov" | "smov" | "ext" | "tbl" | "tbx" | "zip1" | "zip2" | "uzp1" | "uzp2" | "trn1" | "trn2" | "addv" | "smaxv" | "umaxv" | "sminv" | "uminv" | "fmla" | "fmls" | "mla" | "mls" | "b.eq" | "b.ne" | "b.lt" | "b.le" | "b.gt" | "b.ge" | "b.hi" | "b.lo" | "b.hs" | "b.ls" | "b.mi" | "b.pl" | "b.vs" | "b.vc"
