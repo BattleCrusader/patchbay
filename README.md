@@ -2,6 +2,8 @@
 
 **Patch requests to specialists, not models.**
 
+*Decoupling experts from the model.*
+
 A local LLM harness: one resident base model, a bank of small adapters, and a
 router that connects each request to the right one — then verifies the answer
 against a real compiler or interpreter when one exists.
@@ -381,6 +383,6 @@ resident: **4.0 GB, zero kills**. The machine is never allowed to swap.
 
 ## Licence
 
-None yet — ask before reuse. The aarch64 corpus tooling assumes locally-owned
+MIT — see [LICENSE](LICENSE). The aarch64 corpus tooling assumes locally-owned
 source material (a purchased book and a public repository); no corpus text is
 committed.
