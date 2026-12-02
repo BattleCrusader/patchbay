@@ -1,4 +1,4 @@
-# model artifacts — reproducible, never commit
+# model artifacts — reproducible via `make convert`, never commit
 *.gguf
 *.safetensors
 *.bin
@@ -7,15 +7,16 @@ out/
 adapters/
 models/
 
-# derived corpora: book text and everything extracted from it stays local
+# derived corpora: book text and anything extracted from it stays local
 data/aarch64/book.txt
+data/aarch64/repo.txt
 data/aarch64/repo/
 data/aarch64/listings.json
+data/aarch64/*.jsonl
 data/aarch64-mlx/
 data/aarch64-v3/
 data/aarch64-synth-fs/
 data/aarch64-tdd-*/
-data/aarch64-tasks.json
 
 # environment
 .venv/
@@ -23,14 +24,3 @@ __pycache__/
 *.pyc
 .DS_Store
 *.log
-
-# keep these: they are the harness, not the payload
-!poc/*.py
-!poc/skills.json
-!tools/*.py
-!tools/*.sh
-!tools/*.gbnf
-
-# derived corpora from the book PDF and a third-party repo
-data/aarch64/repo.txt
-data/aarch64/*.jsonl

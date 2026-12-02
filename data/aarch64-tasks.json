@@ -1,0 +1,33 @@
+[
+ {"name": "exit42",
+  "spec": "Write a macOS AArch64 program that returns exit status 42 and prints nothing.",
+  "expect_rc": 42, "expect_stdout": ""},
+
+ {"name": "puts_hi",
+  "spec": "Write a macOS AArch64 program that prints exactly the text 'hi' followed by a newline, then returns 0.",
+  "expect_rc": 0, "expect_stdout": "hi\n"},
+
+ {"name": "hello",
+  "spec": "Write a macOS AArch64 program that prints 'Hello, World!' followed by a newline, then returns 0.",
+  "expect_rc": 0, "expect_stdout": "Hello, World!\n"},
+
+ {"name": "sum_1_10",
+  "spec": "Write a macOS AArch64 program that adds the integers 1 through 10 in a loop and prints the result as a decimal number followed by a newline, then returns 0. The answer is 55.",
+  "expect_rc": 0, "expect_stdout": "55\n"},
+
+ {"name": "factorial6",
+  "spec": "Write a macOS AArch64 program that computes 6 factorial with a loop and prints the result as a decimal number followed by a newline, then returns 0. The answer is 720.",
+  "expect_rc": 0, "expect_stdout": "720\n"},
+
+ {"name": "strlen",
+  "spec": "Write a macOS AArch64 program that computes the length of the string 'assembly' itself (not hardcoded) and prints only that number followed by a newline, then returns 0. The answer is 8.",
+  "expect_rc": 0, "expect_stdout": "8\n"},
+
+ {"name": "max3",
+  "spec": "Write a macOS AArch64 program that finds the largest of the values 3, 9 and 2 and prints it followed by a newline, then returns 0. The answer is 9.",
+  "expect_rc": 0, "expect_stdout": "9\n"},
+
+ {"name": "alphabet",
+  "spec": "Write a macOS AArch64 program that prints the capital letters A to Z with no spaces, followed by a newline, then returns 0.",
+  "expect_rc": 0, "expect_stdout": "ABCDEFGHIJKLMNOPQRSTUVWXYZ\n"}
+]
